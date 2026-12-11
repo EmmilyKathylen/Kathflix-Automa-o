@@ -14,7 +14,6 @@ on:
           - tudo
           - unitarios
           - e2e
-
         navegador: 
            description: 'Navegador do E2E'
            required: true

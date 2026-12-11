@@ -39,7 +39,7 @@ jobs:
       - run: npm ci
       - run: npm test
 
-    e2e:
+  e2e:
       name: Testes E2E
       needs: unit
       runs-on: ubuntu-latest

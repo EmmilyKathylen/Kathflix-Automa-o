@@ -1,4 +1,4 @@
-name: CI - KathFlix
+name: CI - kathFlix
 on:
   push:
     branches: [main]

@@ -24,7 +24,9 @@ on:
              - chromium
              - firefox
              - webkit
-jobs: 
+
+
+ jobs: 
   unit:
    name: Testes unitários 
    runs-on: ubuntu-latest

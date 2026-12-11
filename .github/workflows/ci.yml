@@ -24,7 +24,6 @@ on:
              - chromium
              - firefox
              - webkit
-
 jobs: 
   unit:
    name: Testes unitários 

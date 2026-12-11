@@ -53,13 +53,13 @@ jobs:
           working-directory: kathflix
           run: npm ci
         - name: Instalar automação
-          working-directory: automation
+          working-directory: Automacao-api
           run: yarn intall --frozen-lockfile
         - name: Instalar Chromium 
-          working-directory: automation
+          working-directory: Automacao-api
           run: npx playwright install --with-deps chromium 
         - name: Rodar testes E2E
-          working-directory: automation
+          working-directory: Automacao-api
           run: npx playwright test --project=chromium 
         - name: Publicar relatório
           if: always()

@@ -14,15 +14,15 @@ on:
           - tudo
           - unitarios
           - e2e
-        navegador: 
-           description: 'Navegador do E2E'
-           required: true
-           type: choice
-           options:
-             - todos
-             - chromium
-             - firefox
-             - webkit
+      navegador: 
+        description: 'Navegador do E2E'
+        required: true
+        type: choice
+        options:
+            - todos
+            - chromium
+            - firefox
+            - webkit
 jobs: 
   unit:
    name: Testes unitários 

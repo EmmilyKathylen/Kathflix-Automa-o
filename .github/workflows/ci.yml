@@ -16,7 +16,7 @@ on:
           - e2e
 
         navegador: 
-           descripton: 'Navegador do E2E'
+           description: 'Navegador do E2E'
            required: true
            type: choice
            options:

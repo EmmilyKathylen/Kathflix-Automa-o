@@ -30,7 +30,7 @@ jobs:
    runs-on: ubuntu-latest
    defaults: 
      run:
-       working-directory: kathFlix
+       working-directory: kathflix
     steps:
       - uses: actions/checkout@v4
       - uses: actions/steup-node@v4
@@ -50,7 +50,7 @@ jobs:
           whith:
              node-version: 22
         - name: Instalar kathFlix
-          working-directory: kathFlix
+          working-directory: kathflix
           run: npm ci
         - name: Instalar automação
           working-directory: automation

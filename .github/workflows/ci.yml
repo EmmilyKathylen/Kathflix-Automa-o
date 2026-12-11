@@ -58,6 +58,9 @@ jobs:
         - name: Instalar Chromium 
           working-directory: automation
           run: npx playwright install --with-deps chromium 
+        - name: Rodar testes E2E
+          working-directory: automation
+          run: npx playwright test --project=chromium 
         - name: Publicar relatório
           if: always()
           uses: actions/upload-artifact@v4
